@@ -1,0 +1,1 @@
+Voor alle basic-layouts heb ik gebruik gemaakt van display: grid, grid-template-columns, grid-template-rows en grid-template-areas. Ik heb door de schets een beeld in me hoofd gekregen van hoe ik het moet gaan maken in visual studio code.
